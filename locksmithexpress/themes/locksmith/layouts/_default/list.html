@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="list-hero">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+  </div>
+</div>
+<div class="container list-content">
+  <div class="post-list">
+    {{ range .Pages }}
+    <article class="post-list-item">
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="post-date">{{ .Date.Format "January 2, 2006" }}</p>
+      <p>{{ .Summary | truncate 200 }}</p>
+      <a href="{{ .RelPermalink }}" class="read-more">Read more →</a>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

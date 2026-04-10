@@ -1,0 +1,18 @@
+# WordPress legacy URL redirects → Hugo clean URLs
+/locks/                    /pages/locks/            301
+/safes/                    /pages/safes/            301
+/access-control/           /pages/access-control/   301
+/contact-us/               /pages/contact-us/       301
+/about/                    /pages/about/            301
+/automotive-security/      /pages/automotive-security/ 301
+/commercial-security/      /pages/commercial-security/ 301
+/residential-security/     /pages/residential-security/ 301
+/contact/                  /pages/contact-us/       301
+
+# WordPress default blog post paths
+/professional-security-care/                          /posts/professional-security-care/ 301
+/security-artistry/                                   /posts/security-artistry/ 301
+/access-control-enables-unprecedented-security/       /posts/access-control-enables-unprecedented-security/ 301
+
+# wp-content media — serve from static/images
+/wp-content/uploads/*     /images/:splat            301

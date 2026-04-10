@@ -1,0 +1,40 @@
+{{ define "main" }}
+<div class="page-hero">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+  </div>
+</div>
+<div class="container page-content">
+  <article class="content-body">
+    {{ .Content }}
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-box cta-box">
+      <h3>Ready to Get Started?</h3>
+      <p>Call us any time — 24 hours a day for emergencies.</p>
+      <a href="tel:+15635564442" class="btn btn-primary">{{ $.Site.Params.phone }}</a>
+      <a href="/pages/contact-us/" class="btn btn-outline" style="margin-top:.5rem;">Send a Message</a>
+    </div>
+    <div class="sidebar-box">
+      <h3>Hours</h3>
+      <ul class="hours-list">
+        <li>{{ $.Site.Params.hours_weekday }}</li>
+        <li>{{ $.Site.Params.hours_saturday }}</li>
+        <li>{{ $.Site.Params.hours_sunday }}</li>
+      </ul>
+      <p class="emergency-text">{{ $.Site.Params.emergency }}</p>
+    </div>
+    <div class="sidebar-box">
+      <h3>Services</h3>
+      <ul class="sidebar-links">
+        <li><a href="/pages/residential-security/">Residential Security</a></li>
+        <li><a href="/pages/commercial-security/">Commercial Security</a></li>
+        <li><a href="/pages/automotive-security/">Automotive Security</a></li>
+        <li><a href="/pages/locks/">Locks</a></li>
+        <li><a href="/pages/safes/">Safes</a></li>
+        <li><a href="/pages/access-control/">Access Control</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>
+{{ end }}

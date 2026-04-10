@@ -1,0 +1,56 @@
+baseURL = "https://locksmithexpress.com/"
+languageCode = "en-us"
+title = "The Locksmith Express"
+theme = "locksmith"
+
+[params]
+  description = "Tri-State Security — Dubuque, IA Locksmith"
+  phone = "(563) 556-4442"
+  address = "450 Central Avenue, Dubuque, IA 52001"
+  hours_weekday = "M–F: 8am–5pm"
+  hours_saturday = "Sat: 8am–12:30pm"
+  hours_sunday = "Sun: Closed"
+  emergency = "24 Hour Emergency Service Available"
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "About"
+    url = "/pages/about/"
+    weight = 10
+  [[menu.main]]
+    name = "Residential"
+    url = "/pages/residential-security/"
+    weight = 20
+  [[menu.main]]
+    name = "Commercial"
+    url = "/pages/commercial-security/"
+    weight = 30
+  [[menu.main]]
+    name = "Automotive"
+    url = "/pages/automotive-security/"
+    weight = 40
+  [[menu.main]]
+    name = "Locks"
+    url = "/pages/locks/"
+    weight = 50
+  [[menu.main]]
+    name = "Safes"
+    url = "/pages/safes/"
+    weight = 60
+  [[menu.main]]
+    name = "Access Control"
+    url = "/pages/access-control/"
+    weight = 70
+  [[menu.main]]
+    name = "Contact Us"
+    url = "/pages/contact-us/"
+    weight = 80
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

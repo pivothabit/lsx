@@ -1,0 +1,6 @@
+name = "locksmith"
+license = "MIT"
+licenselink = ""
+description = "Custom theme for The Locksmith Express"
+homepage = "https://locksmithexpress.com"
+min_version = "0.112.0"
