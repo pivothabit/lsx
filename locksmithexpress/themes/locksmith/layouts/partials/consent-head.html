@@ -1,0 +1,28 @@
+{{/*
+  Google Consent Mode v2 — denied-by-default initialization.
+  This MUST run before any tag (GA4, Ads, etc.) would fire.
+  No gtag.js network request is issued here; that script is loaded lazily by
+  /js/consent.js only after the user grants analytics consent.
+*/}}
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+
+  // Consent Mode v2 — every signal denied until the user chooses.
+  gtag('consent', 'default', {
+    'ad_storage':            'denied',
+    'ad_user_data':          'denied',
+    'ad_personalization':    'denied',
+    'analytics_storage':     'denied',
+    'functionality_storage': 'denied',
+    'personalization_storage':'denied',
+    'security_storage':      'granted',
+    'wait_for_update':       500
+  });
+
+  // CCPA/CPRA signal — opt the user out of "sale/share" by default.
+  // Flipped off only after explicit Accept All or Marketing toggle on.
+  gtag('set', 'ads_data_redaction', true);
+  gtag('set', 'url_passthrough', true);
+</script>

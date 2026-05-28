@@ -1,68 +1,88 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Services on The Locksmith Express</title>
-    <link>http://localhost:1313/pages/</link>
-    <description>Recent content in Services on The Locksmith Express</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 30 Dec 2014 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/pages/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>About</title>
-      <link>http://localhost:1313/pages/about/</link>
-      <pubDate>Tue, 30 Dec 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/about/</guid>
-      <description>&lt;p&gt;On June 13, 1981, Shavers Plus opened at 1360 Central Avenue in Dubuque, IA.&#xA;Shavers Plus was dedicated to providing small appliance repair and sales of new small appliances.  This included shavers, coffee makers, hair dryers, lamps, and a variety of other small and personal appliances.&#xA;From the beginning, Shavers Plus included a key cutting counter and a selection of several thousand of the most popular household and automotive keys.&#xA;Over time, locks and other security accessories were added.&#xA;Through opportunity and necessity, The Locksmith Express was born to serve the security needs of the Tri-State Area.&#xA;The Locksmith Express provides professional locksmithing services to Dubuque, IA, and the greater Tri-State Area, including Iowa, Illinois, and Wisconsin.&#xA;This includes Commercial locksmithing such as access control systems, high security locks, and safes; Residential lock services including rekeying, unlocks, security surveys; and Automotive lock services including lockouts, lost key replacement, and much more.&#xA;The Locksmith Express offers many professional locksmithing products to the community, including:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Residential Security</title>
-      <link>http://localhost:1313/pages/residential-security/</link>
-      <pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/residential-security/</guid>
-      <description>&lt;p&gt;The Locksmith Express proudly serves homeowners throughout the Tri-State area with layers of residential security:&lt;/p&gt;&#xA;&lt;h2 id=&#34;door-locks--hardware&#34;&gt;Door Locks &amp;amp; Hardware&lt;/h2&gt;&#xA;&lt;p&gt;We are proud to offer our customers both residential and commercial-grade Schlage locks for their home security needs in a variety of attractive&lt;a href=&#34;http://localhost:1313/images/2014/12/schlage.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/2014/12/schlage-300x209.jpg&#34; alt=&#34;schlage&#34;&gt;&lt;/a&gt; colors and finishes.&#xA;For more security conscious consumers, we also offer commercial grade product from Medeco, Assa Abloy, and others to secure your home.&#xA;Talk to one of our security technicians to get a recommendation based on your particular needs.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Commercial Security</title>
-      <link>http://localhost:1313/pages/commercial-security/</link>
-      <pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/commercial-security/</guid>
-      <description>&lt;p&gt;The Locksmith Express specializes in securing small businesses, commercial locations, and large institutional facilities through a multitude of safeguards.&lt;/p&gt;&#xA;&lt;h2 id=&#34;high-security-lock-hardware&#34;&gt;High Security Lock Hardware&lt;/h2&gt;&#xA;&lt;p&gt;The Locksmith Express is proud to offer the industry&amp;rsquo;s finest high security hardware from makers such as:&lt;a href=&#34;http://localhost:1313/images/2014/12/mul-t-lock.jpg&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/2014/12/mul-t-lock-300x140.jpg&#34; alt=&#34;mul-t-lock&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Medeco&lt;/li&gt;&#xA;&lt;li&gt;Assa Abloy&lt;/li&gt;&#xA;&lt;li&gt;Mul-T-Lock&lt;/li&gt;&#xA;&lt;li&gt;and others&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;We happily consult to find the best combination of features and capabilities, including:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Advanced penetration resistance&lt;/li&gt;&#xA;&lt;li&gt;Non-duplicable keys&lt;/li&gt;&#xA;&lt;li&gt;Restricted keyways&lt;/li&gt;&#xA;&lt;li&gt;Hardened bolts and frames&lt;/li&gt;&#xA;&lt;li&gt;Multiple locking mechanisms&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;security-doors-and-fire-rated-hardware&#34;&gt;Security Doors and Fire Rated Hardware&lt;/h2&gt;&#xA;&lt;p&gt;Each year, institutions spend thousands of dollars on expensive fire doors and other hardware they are required to buy, only to accidentally void their warranty and fail their fire inspections due to improper installation or incorrect selection of hardware.&#xA;Our technicians have received advanced training and certifications to service and install your facility&amp;rsquo;s hardware in accordance with equipment warranties and applicable code.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Automotive Security</title>
-      <link>http://localhost:1313/pages/automotive-security/</link>
-      <pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/automotive-security/</guid>
-      <description>&lt;p&gt;We stock more than 30,000 keys for automotive applications including cars, trucks, RVs, motorcycles, and watercraft.&lt;a href=&#34;http://localhost:1313/images/2014/12/key.png&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/2014/12/key-270x300.png&#34; alt=&#34;key&#34;&gt;&lt;/a&gt;&#xA;We even produce some of the hard to find keys:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Keys with transponders coded to the car&amp;rsquo;s computer&lt;/li&gt;&#xA;&lt;li&gt;&amp;ldquo;Sidewinder&amp;rdquo; keys&lt;/li&gt;&#xA;&lt;li&gt;Specialty and hard-to-find keys&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;We are able to produce keys by duplication, by code to factory specifications, and custom fit to your lock&amp;rsquo;s tolerances.&#xA;We are perhaps most famous for our 24 hour emergency lockout service, unlocking all makes and models of vehicles.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Locks</title>
-      <link>http://localhost:1313/pages/locks/</link>
-      <pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/locks/</guid>
-      <description>&lt;p&gt;According to the U.S. Bureau of Justice, 57% of successful burglaries happen without the use of force of any kind.&#xA;In case you missed that, let me be more direct: nearly two thirds of burglaries happen because a door or window was left unlocked.  It was a simple crime of opportunity.&#xA;Here are some other facts about burglary:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;The number one stolen item is portable electronics - things like dvd players, televisions, game consoles, etc.&lt;/li&gt;&#xA;&lt;li&gt;A close second is personal items - jewelry, watches, luggage, keys, etc.&lt;/li&gt;&#xA;&lt;li&gt;Third is all money and related items - wallets, purses, loose cash and credit cards.&lt;/li&gt;&#xA;&lt;li&gt;Only 1 in 10 burglaries ever results in an arrest.  It&amp;rsquo;s up to you to prevent the crime because your items are almost always gone forever.&lt;/li&gt;&#xA;&lt;li&gt;The majority of losses from burglaries are about the size of most people&amp;rsquo;s insurance deductible - $600-1000 - so don&amp;rsquo;t pretend insurance will cover your losses.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The fact is &lt;em&gt;it&amp;rsquo;s easy&lt;/em&gt; to become the home on the block that leaves something unlocked&amp;hellip;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Safes</title>
-      <link>http://localhost:1313/pages/safes/</link>
-      <pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/safes/</guid>
-      <description>&lt;p&gt;Want to know how to cut your burglary exposure in half? (Actually, by 50.9%) Buy a safe.&#xA;Roughly half of the most sought after items burglars look for can be securely locked away in a household safe.&#xA;Look at these statistics from the U.S. Bureau of Justice:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Personal objects like jewelry, watches, keys and other things make up 31.1% of what&amp;rsquo;s taken.  (This category also sometimes includes larger items like briefcases - we&amp;rsquo;re not including those.)&lt;/li&gt;&#xA;&lt;li&gt;Cash, coins, check, credit cards and other monetary instruments make up 16.9%&lt;/li&gt;&#xA;&lt;li&gt;Guns make up another 2.9%&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The other 50% of the items stolen include bigger things like electronics, appliances, cars, tools, and the like.&#xA;But the point is you have the power and ability to protect roughly half of what the thieves are after simply by taking one small step:&#xA;Install and use a Gardall or Amsec safe from The Locksmith Express in your home or business.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Access Control</title>
-      <link>http://localhost:1313/pages/access-control/</link>
-      <pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/access-control/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;http://localhost:1313/images/2013/12/millennium-groupinc-logo.png&#34;&gt;&lt;img src=&#34;http://localhost:1313/images/2013/12/millennium-groupinc-logo.png&#34; alt=&#34;millennium-groupinc-logo&#34;&gt;&lt;/a&gt;&#xA;The Locksmith Express is a proud provider of Millenium Access Control systems.&#xA;While locks and keys are still the most popular avenue to attempt to protect property, they have their shortcomings:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Most keys can be duplicated by anyone, creating little control over who actually has access to secure areas.&lt;/li&gt;&#xA;&lt;li&gt;There is no way to monitor who uses a key in any given lock, providing no traceability in the event of loss.&lt;/li&gt;&#xA;&lt;li&gt;In the event a key is lost or stolen, it can cost hundreds or even thousands of dollars to re-secure the facility by rekeying and reissuing keys. This expense must be incurred every time a key is lost or stolen or security quickly deteriorates.&lt;/li&gt;&#xA;&lt;li&gt;There is little system flexibility - the key system must be expertly designed by a professional locksmith based on the input of users. If use of the system changes such that one user needs unanticipated access to a room or area, overly broad access is often granted, or the locksmith must return to re-engineer the system at significant expense.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Access Control systems were designed to solve these problems:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Contact Us</title>
-      <link>http://localhost:1313/pages/contact-us/</link>
-      <pubDate>Thu, 30 Oct 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/pages/contact-us/</guid>
-      <description>&lt;p&gt;We are available for &lt;strong&gt;24 Hour Emergency Service&lt;/strong&gt; including car unlocks, house lockouts, commercial lock malfunctions, and safe and vault problems.&#xA;Call us at:&lt;/p&gt;&#xA;&lt;h1 id=&#34;563-556-4442&#34;&gt;(563) 556-4442&lt;/h1&gt;&#xA;&lt;p&gt;or fill out the form at the bottom of this page to email us.&#xA;Our hours are:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;M-F: 8am to 5pm&lt;/li&gt;&#xA;&lt;li&gt;Sat: 8am to 12:30pm&lt;/li&gt;&#xA;&lt;li&gt;Sun: Closed&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Our Address is:&#xA;450 Central Avenue&#xA;Dubuque, IA  52001&#xA;To send us a message, please fill out and submit the following form.&#xA;We do our best to answer all messages within 1 to 2 business days.&#xA;NOTE: These messages are not monitored after hours or in real time.  Please do not use this form for urgent matters, such as emergency unlocks.  For emergencies day or night, please call (563) 556-4442.&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Services on The Locksmith Express</title><link>https://locksmithexpress.com/pages/</link><description>Recent content in Services on The Locksmith Express</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 28 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://locksmithexpress.com/pages/index.xml" rel="self" type="application/rss+xml"/><item><title>About</title><link>https://locksmithexpress.com/pages/about/</link><pubDate>Tue, 30 Dec 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/about/</guid><description>&lt;p&gt;On June 13, 1981, Shavers Plus opened at 1360 Central Avenue in Dubuque, IA.
+Shavers Plus was dedicated to providing small appliance repair and sales of new small appliances.  This included shavers, coffee makers, hair dryers, lamps, and a variety of other small and personal appliances.
+From the beginning, Shavers Plus included a key cutting counter and a selection of several thousand of the most popular household and automotive keys.
+Over time, locks and other security accessories were added.
+Through opportunity and necessity, The Locksmith Express was born to serve the security needs of the Tri-State Area.
+The Locksmith Express provides professional locksmithing services to Dubuque, IA, and the greater Tri-State Area, including Iowa, Illinois, and Wisconsin.
+This includes Commercial locksmithing such as access control systems, high security locks, and safes; Residential lock services including rekeying, unlocks, security surveys; and Automotive lock services including lockouts, lost key replacement, and much more.
+The Locksmith Express offers many professional locksmithing products to the community, including:&lt;/p&gt;</description></item><item><title>Residential Security</title><link>https://locksmithexpress.com/pages/residential-security/</link><pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/residential-security/</guid><description>&lt;p&gt;The Locksmith Express proudly serves homeowners throughout the Tri-State area with layers of residential security:&lt;/p&gt;
+&lt;h2 id="door-locks--hardware"&gt;Door Locks &amp;amp; Hardware&lt;/h2&gt;
+&lt;p&gt;We are proud to offer our customers both residential and commercial-grade Schlage locks for their home security needs in a variety of attractive&lt;a href="https://locksmithexpress.com/images/2014/12/schlage.jpg"&gt;&lt;img src="https://locksmithexpress.com/images/2014/12/schlage-300x209.jpg" alt="schlage"&gt;&lt;/a&gt; colors and finishes.
+For more security conscious consumers, we also offer commercial grade product from Medeco, Assa Abloy, and others to secure your home.
+Talk to one of our security technicians to get a recommendation based on your particular needs.&lt;/p&gt;</description></item><item><title>Commercial Security</title><link>https://locksmithexpress.com/pages/commercial-security/</link><pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/commercial-security/</guid><description>&lt;p&gt;The Locksmith Express specializes in securing small businesses, commercial locations, and large institutional facilities through a multitude of safeguards.&lt;/p&gt;
+&lt;h2 id="high-security-lock-hardware"&gt;High Security Lock Hardware&lt;/h2&gt;
+&lt;p&gt;The Locksmith Express is proud to offer the industry&amp;rsquo;s finest high security hardware from makers such as:&lt;a href="https://locksmithexpress.com/images/2014/12/mul-t-lock.jpg"&gt;&lt;img src="https://locksmithexpress.com/images/2014/12/mul-t-lock-300x140.jpg" alt="mul-t-lock"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Medeco&lt;/li&gt;
+&lt;li&gt;Assa Abloy&lt;/li&gt;
+&lt;li&gt;Mul-T-Lock&lt;/li&gt;
+&lt;li&gt;and others&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We happily consult to find the best combination of features and capabilities, including:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Advanced penetration resistance&lt;/li&gt;
+&lt;li&gt;Non-duplicable keys&lt;/li&gt;
+&lt;li&gt;Restricted keyways&lt;/li&gt;
+&lt;li&gt;Hardened bolts and frames&lt;/li&gt;
+&lt;li&gt;Multiple locking mechanisms&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="security-doors-and-fire-rated-hardware"&gt;Security Doors and Fire Rated Hardware&lt;/h2&gt;
+&lt;p&gt;Each year, institutions spend thousands of dollars on expensive fire doors and other hardware they are required to buy, only to accidentally void their warranty and fail their fire inspections due to improper installation or incorrect selection of hardware.
+Our technicians have received advanced training and certifications to service and install your facility&amp;rsquo;s hardware in accordance with equipment warranties and applicable code.&lt;/p&gt;</description></item><item><title>Automotive Security</title><link>https://locksmithexpress.com/pages/automotive-security/</link><pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/automotive-security/</guid><description>&lt;p&gt;We stock more than 30,000 keys for automotive applications including cars, trucks, RVs, motorcycles, and watercraft.&lt;a href="https://locksmithexpress.com/images/2014/12/key.png"&gt;&lt;img src="https://locksmithexpress.com/images/2014/12/key-270x300.png" alt="key"&gt;&lt;/a&gt;
+We even produce some of the hard to find keys:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Keys with transponders coded to the car&amp;rsquo;s computer&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;Sidewinder&amp;rdquo; keys&lt;/li&gt;
+&lt;li&gt;Specialty and hard-to-find keys&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We are able to produce keys by duplication, by code to factory specifications, and custom fit to your lock&amp;rsquo;s tolerances.
+We are perhaps most famous for our 24 hour emergency lockout service, unlocking all makes and models of vehicles.&lt;/p&gt;</description></item><item><title>Locks</title><link>https://locksmithexpress.com/pages/locks/</link><pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/locks/</guid><description>&lt;p&gt;According to the U.S. Bureau of Justice, 57% of successful burglaries happen without the use of force of any kind.
+In case you missed that, let me be more direct: nearly two thirds of burglaries happen because a door or window was left unlocked.  It was a simple crime of opportunity.
+Here are some other facts about burglary:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The number one stolen item is portable electronics - things like dvd players, televisions, game consoles, etc.&lt;/li&gt;
+&lt;li&gt;A close second is personal items - jewelry, watches, luggage, keys, etc.&lt;/li&gt;
+&lt;li&gt;Third is all money and related items - wallets, purses, loose cash and credit cards.&lt;/li&gt;
+&lt;li&gt;Only 1 in 10 burglaries ever results in an arrest.  It&amp;rsquo;s up to you to prevent the crime because your items are almost always gone forever.&lt;/li&gt;
+&lt;li&gt;The majority of losses from burglaries are about the size of most people&amp;rsquo;s insurance deductible - $600-1000 - so don&amp;rsquo;t pretend insurance will cover your losses.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The fact is &lt;em&gt;it&amp;rsquo;s easy&lt;/em&gt; to become the home on the block that leaves something unlocked&amp;hellip;&lt;/p&gt;</description></item><item><title>Safes</title><link>https://locksmithexpress.com/pages/safes/</link><pubDate>Tue, 01 Jul 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/safes/</guid><description>&lt;p&gt;Want to know how to cut your burglary exposure in half? (Actually, by 50.9%) Buy a safe.
+Roughly half of the most sought after items burglars look for can be securely locked away in a household safe.
+Look at these statistics from the U.S. Bureau of Justice:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Personal objects like jewelry, watches, keys and other things make up 31.1% of what&amp;rsquo;s taken.  (This category also sometimes includes larger items like briefcases - we&amp;rsquo;re not including those.)&lt;/li&gt;
+&lt;li&gt;Cash, coins, check, credit cards and other monetary instruments make up 16.9%&lt;/li&gt;
+&lt;li&gt;Guns make up another 2.9%&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The other 50% of the items stolen include bigger things like electronics, appliances, cars, tools, and the like.
+But the point is you have the power and ability to protect roughly half of what the thieves are after simply by taking one small step:
+Install and use a Gardall or Amsec safe from The Locksmith Express in your home or business.&lt;/p&gt;</description></item><item><title>Access Control</title><link>https://locksmithexpress.com/pages/access-control/</link><pubDate>Mon, 29 Dec 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/access-control/</guid><description>&lt;p&gt;&lt;a href="https://locksmithexpress.com/images/2013/12/millennium-groupinc-logo.png"&gt;&lt;img src="https://locksmithexpress.com/images/2013/12/millennium-groupinc-logo.png" alt="millennium-groupinc-logo"&gt;&lt;/a&gt;
+The Locksmith Express is a proud provider of Millenium Access Control systems.
+While locks and keys are still the most popular avenue to attempt to protect property, they have their shortcomings:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Most keys can be duplicated by anyone, creating little control over who actually has access to secure areas.&lt;/li&gt;
+&lt;li&gt;There is no way to monitor who uses a key in any given lock, providing no traceability in the event of loss.&lt;/li&gt;
+&lt;li&gt;In the event a key is lost or stolen, it can cost hundreds or even thousands of dollars to re-secure the facility by rekeying and reissuing keys. This expense must be incurred every time a key is lost or stolen or security quickly deteriorates.&lt;/li&gt;
+&lt;li&gt;There is little system flexibility - the key system must be expertly designed by a professional locksmith based on the input of users. If use of the system changes such that one user needs unanticipated access to a room or area, overly broad access is often granted, or the locksmith must return to re-engineer the system at significant expense.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Access Control systems were designed to solve these problems:&lt;/p&gt;</description></item><item><title>Contact Us</title><link>https://locksmithexpress.com/pages/contact-us/</link><pubDate>Thu, 30 Oct 2014 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/contact-us/</guid><description>&lt;p&gt;We are available for &lt;strong&gt;24 Hour Emergency Service&lt;/strong&gt; including car unlocks, house lockouts, commercial lock malfunctions, and safe and vault problems.
+Call us at:&lt;/p&gt;
+&lt;h1 id="563-556-4442"&gt;(563) 556-4442&lt;/h1&gt;
+&lt;p&gt;or fill out the form at the bottom of this page to email us.
+Our hours are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;M-F: 8am to 5pm&lt;/li&gt;
+&lt;li&gt;Sat: 8am to 12:30pm&lt;/li&gt;
+&lt;li&gt;Sun: Closed&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Our Address is:
+450 Central Avenue
+Dubuque, IA  52001
+To send us a message, please fill out and submit the following form.
+We do our best to answer all messages within 1 to 2 business days.
+NOTE: These messages are not monitored after hours or in real time.  Please do not use this form for urgent matters, such as emergency unlocks.  For emergencies day or night, please call (563) 556-4442.&lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>https://locksmithexpress.com/pages/privacy-policy/</link><pubDate>Thu, 28 May 2026 00:00:00 +0000</pubDate><guid>https://locksmithexpress.com/pages/privacy-policy/</guid><description>&lt;p&gt;&lt;strong&gt;Effective date:&lt;/strong&gt; May 28, 2026
+&lt;strong&gt;Last updated:&lt;/strong&gt; May 28, 2026&lt;/p&gt;
+&lt;p&gt;This Privacy Policy explains how &lt;strong&gt;The Locksmith Express&lt;/strong&gt; (&amp;ldquo;we,&amp;rdquo; &amp;ldquo;us,&amp;rdquo; or &amp;ldquo;our&amp;rdquo;) collects, uses, shares, and protects personal information when you visit &lt;strong&gt;locksmithexpress.com&lt;/strong&gt; (the &amp;ldquo;Site&amp;rdquo;) or contact us about our locksmithing products and services. Please read it carefully. If you do not agree with this Policy, please do not use the Site.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="1-who-we-are"&gt;1. Who We Are&lt;/h2&gt;
+&lt;p&gt;The Locksmith Express is the controller responsible for personal information collected through this Site.&lt;/p&gt;</description></item></channel></rss>

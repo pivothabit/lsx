@@ -1,0 +1,103 @@
+{{/*
+  Consent banner + preferences modal.
+  Hidden by default; /js/consent.js reveals the banner if no stored choice exists
+  and opens the modal when "Preferences" or the footer link is clicked.
+*/}}
+<div id="cmp-banner"
+     class="cmp-banner"
+     role="dialog"
+     aria-modal="false"
+     aria-labelledby="cmp-banner-title"
+     aria-describedby="cmp-banner-desc"
+     hidden>
+  <div class="cmp-banner__inner">
+    <div class="cmp-banner__text">
+      <h2 id="cmp-banner-title" class="cmp-banner__title">Your Privacy Choices</h2>
+      <p id="cmp-banner-desc" class="cmp-banner__desc">
+        We use cookies and similar technologies for site functionality, analytics,
+        and to understand how visitors use our site. You can accept all, reject
+        non-essential, or choose which categories to allow. Strictly necessary
+        cookies are always active. See our
+        <a href="{{ .Site.Params.privacyPolicyUrl | default "/" }}">Privacy Policy</a>
+        for details. California residents may exercise the "Do Not Sell or Share
+        My Personal Information" right via the link below or the Preferences panel.
+      </p>
+    </div>
+    <div class="cmp-banner__actions">
+      <button type="button" class="cmp-btn cmp-btn--ghost" data-cmp-action="reject">Reject Non-Essential</button>
+      <button type="button" class="cmp-btn cmp-btn--ghost" data-cmp-action="open-prefs">Preferences</button>
+      <button type="button" class="cmp-btn cmp-btn--primary" data-cmp-action="accept">Accept All</button>
+    </div>
+  </div>
+</div>
+
+<div id="cmp-modal"
+     class="cmp-modal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="cmp-modal-title"
+     hidden>
+  <div class="cmp-modal__backdrop" data-cmp-action="close-prefs"></div>
+  <div class="cmp-modal__panel" role="document">
+    <header class="cmp-modal__header">
+      <h2 id="cmp-modal-title">Cookie & Privacy Preferences</h2>
+      <button type="button" class="cmp-modal__close" data-cmp-action="close-prefs" aria-label="Close preferences">&times;</button>
+    </header>
+    <div class="cmp-modal__body">
+      <p class="cmp-modal__intro">
+        Choose which categories of cookies and tracking technologies you allow.
+        Your choice is stored in your browser and applies on this device only.
+        You can change it at any time via the "Cookie Preferences" link in the footer.
+      </p>
+
+      <section class="cmp-cat">
+        <div class="cmp-cat__row">
+          <h3 class="cmp-cat__title">Strictly Necessary</h3>
+          <span class="cmp-cat__always">Always Active</span>
+        </div>
+        <p class="cmp-cat__desc">Required for the site to function — navigation, security, and remembering your privacy choice. Cannot be disabled.</p>
+      </section>
+
+      <section class="cmp-cat">
+        <div class="cmp-cat__row">
+          <h3 class="cmp-cat__title">Analytics</h3>
+          <label class="cmp-switch">
+            <input type="checkbox" data-cmp-cat="analytics" />
+            <span class="cmp-switch__slider" aria-hidden="true"></span>
+            <span class="cmp-switch__label">Allow analytics cookies</span>
+          </label>
+        </div>
+        <p class="cmp-cat__desc">Lets us measure visits and understand which pages and content are most useful. Loads Google Analytics 4 only when enabled.</p>
+      </section>
+
+      <section class="cmp-cat">
+        <div class="cmp-cat__row">
+          <h3 class="cmp-cat__title">Marketing &amp; Advertising</h3>
+          <label class="cmp-switch">
+            <input type="checkbox" data-cmp-cat="marketing" />
+            <span class="cmp-switch__slider" aria-hidden="true"></span>
+            <span class="cmp-switch__label">Allow marketing cookies</span>
+          </label>
+        </div>
+        <p class="cmp-cat__desc">Used for ad personalization, conversion measurement, and audience building. Enabling this also opts you in to sharing personal information with advertising partners ("sale/share" under CCPA/CPRA).</p>
+      </section>
+
+      <section class="cmp-cat">
+        <div class="cmp-cat__row">
+          <h3 class="cmp-cat__title">Functional &amp; Personalization</h3>
+          <label class="cmp-switch">
+            <input type="checkbox" data-cmp-cat="functional" />
+            <span class="cmp-switch__slider" aria-hidden="true"></span>
+            <span class="cmp-switch__label">Allow functional cookies</span>
+          </label>
+        </div>
+        <p class="cmp-cat__desc">Enables enhanced features such as remembering user preferences or session-specific personalization.</p>
+      </section>
+    </div>
+    <footer class="cmp-modal__footer">
+      <button type="button" class="cmp-btn cmp-btn--ghost" data-cmp-action="reject">Reject Non-Essential</button>
+      <button type="button" class="cmp-btn cmp-btn--ghost" data-cmp-action="save-prefs">Save Preferences</button>
+      <button type="button" class="cmp-btn cmp-btn--primary" data-cmp-action="accept">Accept All</button>
+    </footer>
+  </div>
+</div>

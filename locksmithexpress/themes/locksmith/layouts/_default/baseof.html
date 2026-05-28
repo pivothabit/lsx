@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  {{ partial "consent-head.html" . }}
 </head>
 <body>
 
@@ -91,10 +92,20 @@
     <div class="footer-bottom">
       <div class="container">
         <p>&copy; {{ now.Year }} The Locksmith Express. All rights reserved.</p>
+        <p class="privacy-links">
+          <a href="{{ .Site.Params.privacyPolicyUrl | default "/" }}">Privacy Policy</a>
+          <span class="sep">|</span>
+          <button type="button" data-cmp-action="open-prefs">Cookie Preferences</button>
+          <span class="sep">|</span>
+          <button type="button" data-cmp-action="do-not-sell">Do Not Sell or Share My Personal Information</button>
+        </p>
       </div>
     </div>
   </footer>
 
+  {{ partial "consent-banner.html" . }}
+
   <script src="/js/main.js"></script>
+  <script src="/js/consent.js" data-ga4-id="{{ .Site.Params.googleAnalyticsId | default "" }}"></script>
 </body>
 </html>

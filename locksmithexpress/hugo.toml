@@ -11,6 +11,10 @@ theme = "locksmith"
   hours_saturday = "Sat: 8am–12:30pm"
   hours_sunday = "Sun: Closed"
   emergency = "24 Hour Emergency Service Available"
+  # Leave empty to disable analytics entirely. When set (e.g. "G-XXXXXXX"),
+  # GA4 is still gated behind explicit user consent via the CMP banner.
+  googleAnalyticsId = ""
+  privacyPolicyUrl = "/pages/privacy-policy/"
 
 [menu]
   [[menu.main]]
