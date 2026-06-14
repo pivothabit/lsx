@@ -22,26 +22,46 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // ── Dropdown nav ───────────────────────────────────────────
-  // Desktop: CSS :hover handles it.
-  // Mobile: tap the parent link to toggle the dropdown open/closed.
+  // Desktop: CSS :hover and :focus-within also open the menu; aria-expanded
+  // is kept in sync by click/keyboard interactions.
+  // Mobile: click toggles open/closed (hover doesn't apply).
   const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
 
-  dropdownToggles.forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      // Only intercept on mobile (nav-toggle is visible)
-      if (window.getComputedStyle(toggle).display === 'none') return;
-
-      e.preventDefault();
-      const parent = link.closest('.has-dropdown');
-      const isOpen = parent.classList.contains('open');
-
-      // Close all other open dropdowns
-      document.querySelectorAll('.has-dropdown.open').forEach(function (el) {
-        el.classList.remove('open');
-      });
-
-      if (!isOpen) parent.classList.add('open');
+  function closeAllDropdowns(except) {
+    dropdownToggles.forEach(function (btn) {
+      if (btn !== except) btn.setAttribute('aria-expanded', 'false');
     });
+  }
+
+  dropdownToggles.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      closeAllDropdowns(btn);
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    });
+
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
+  // Escape anywhere inside an open submenu closes it and returns focus to toggle.
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    const openToggle = document.querySelector('.dropdown-toggle[aria-expanded="true"]');
+    if (!openToggle) return;
+    const submenu = document.getElementById(openToggle.getAttribute('aria-controls'));
+    if (submenu && submenu.contains(document.activeElement)) {
+      openToggle.setAttribute('aria-expanded', 'false');
+      openToggle.focus();
+    }
+  });
+
+  // Click outside any dropdown closes all.
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.has-dropdown')) closeAllDropdowns();
   });
 
   // ── Contact form → Cloudflare Worker → Resend ─────────────

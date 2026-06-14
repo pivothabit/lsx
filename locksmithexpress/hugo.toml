@@ -15,6 +15,7 @@ theme = "locksmith"
   # GA4 is still gated behind explicit user consent via the CMP banner.
   googleAnalyticsId = ""
   privacyPolicyUrl = "/pages/privacy-policy/"
+  accessibilityUrl = "/pages/accessibility/"
 
 [menu]
   [[menu.main]]

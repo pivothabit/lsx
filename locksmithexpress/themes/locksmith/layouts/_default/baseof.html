@@ -25,24 +25,24 @@
         </div>
       </div>
     </div>
-    <nav class="main-nav">
+    <nav class="main-nav" aria-label="Primary">
       <div class="container">
-        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <ul class="nav-list">
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+        <ul id="primary-nav" class="nav-list">
           <li class="nav-item{{ if eq .RelPermalink "/" }} active{{ end }}">
             <a href="/">Home</a>
           </li>
           <li class="nav-item has-dropdown">
-            <a href="#" class="dropdown-toggle">Featured Products <span class="arrow">▾</span></a>
-            <ul class="dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="dropdown-featured">Featured Products</button>
+            <ul id="dropdown-featured" class="dropdown">
               <li><a href="/pages/safes/">Safes</a></li>
               <li><a href="/pages/locks/">Locks</a></li>
               <li><a href="/pages/access-control/">Access Control</a></li>
             </ul>
           </li>
           <li class="nav-item has-dropdown">
-            <a href="#" class="dropdown-toggle">Core Services <span class="arrow">▾</span></a>
-            <ul class="dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="dropdown-services">Core Services</button>
+            <ul id="dropdown-services" class="dropdown">
               <li><a href="/pages/commercial-security/">Commercial Security</a></li>
               <li><a href="/pages/residential-security/">Residential Security</a></li>
               <li><a href="/pages/automotive-security/">Automotive Security</a></li>
@@ -94,9 +94,11 @@
         <p>&copy; {{ now.Year }} The Locksmith Express. All rights reserved.</p>
         <p class="privacy-links">
           <a href="{{ .Site.Params.privacyPolicyUrl | default "/" }}">Privacy Policy</a>
-          <span class="sep">|</span>
+          <span class="sep" aria-hidden="true">|</span>
+          <a href="{{ .Site.Params.accessibilityUrl | default "/" }}">Accessibility</a>
+          <span class="sep" aria-hidden="true">|</span>
           <button type="button" data-cmp-action="open-prefs">Cookie Preferences</button>
-          <span class="sep">|</span>
+          <span class="sep" aria-hidden="true">|</span>
           <button type="button" data-cmp-action="do-not-sell">Do Not Sell or Share My Personal Information</button>
         </p>
       </div>

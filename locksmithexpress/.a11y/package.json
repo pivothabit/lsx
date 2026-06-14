@@ -1,0 +1,12 @@
+{
+  "name": "lsx-a11y-tooling",
+  "version": "1.0.0",
+  "description": "Accessibility audit tooling for locksmithexpress.com (not shipped)",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/cli": "^4.11.3",
+    "http-server": "^14.1.1",
+    "pa11y-ci": "^4.1.1"
+  }
+}
