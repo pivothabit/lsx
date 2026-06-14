@@ -51,6 +51,15 @@ a:hover { text-decoration: underline; }
 .content-body a:hover,
 .contact-detail a:hover { text-decoration: underline; }
 
+/* Smaller metadata text after a link (e.g. "(PDF, opens in new tab)") — visible
+   to all users so they know what they are about to open. */
+.link-meta {
+  font-size: .8em;
+  font-weight: 400;
+  opacity: .85;
+  margin-left: .15em;
+}
+
 img { max-width: 100%; height: auto; display: block; }
 
 ul { padding-left: 1.25rem; }
