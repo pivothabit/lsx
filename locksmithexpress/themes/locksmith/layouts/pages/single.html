@@ -63,8 +63,15 @@
         <label for="message">Message</label>
         <textarea id="message" name="message" required placeholder="Tell us how we can help…"></textarea>
 
+        {{ with .Site.Params.turnstileSiteKey }}
+        <div class="cf-turnstile" data-sitekey="{{ . }}" data-theme="light" data-action="contact"></div>
+        {{ end }}
+
         <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
       </form>
+      {{ with .Site.Params.turnstileSiteKey }}
+      <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+      {{ end }}
     </div>
   </div>
   <div style="margin-top:1rem;">

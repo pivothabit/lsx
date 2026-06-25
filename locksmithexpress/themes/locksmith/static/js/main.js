@@ -71,6 +71,16 @@ document.addEventListener('DOMContentLoaded', function () {
       e.preventDefault();
       const btn = form.querySelector('button[type="submit"]');
       const originalText = btn.textContent;
+
+      const turnstileEl = form.querySelector('.cf-turnstile');
+      const turnstileField = form.querySelector('[name="cf-turnstile-response"]');
+      const turnstileToken = turnstileField ? turnstileField.value : '';
+
+      if (turnstileEl && !turnstileToken) {
+        alert('Please complete the human-verification challenge before sending.');
+        return;
+      }
+
       btn.textContent = 'Sending…';
       btn.disabled = true;
 
@@ -80,7 +90,14 @@ document.addEventListener('DOMContentLoaded', function () {
         phone:   (form.querySelector('[name="phone"]')   || {}).value || '',
         service: (form.querySelector('[name="service"]') || {}).value || '',
         message: (form.querySelector('[name="message"]') || {}).value || '',
+        cfTurnstileResponse: turnstileToken
       };
+
+      function resetCaptcha() {
+        if (turnstileEl && window.turnstile && typeof window.turnstile.reset === 'function') {
+          try { window.turnstile.reset(turnstileEl); } catch (_) { /* noop */ }
+        }
+      }
 
       fetch(form.action, {
         method: 'POST',
@@ -100,6 +117,7 @@ document.addEventListener('DOMContentLoaded', function () {
           } else {
             btn.textContent = originalText;
             btn.disabled = false;
+            resetCaptcha();
             alert(json.error || 'Something went wrong. Please call us at (563) 556-4442.');
           }
         })
@@ -107,6 +125,7 @@ document.addEventListener('DOMContentLoaded', function () {
           console.error('Form error:', err);
           btn.textContent = originalText;
           btn.disabled = false;
+          resetCaptcha();
           alert('Network error. Please call us at (563) 556-4442.');
         });
     });

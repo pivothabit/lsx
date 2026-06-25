@@ -16,6 +16,10 @@ theme = "locksmith"
   googleAnalyticsId = ""
   privacyPolicyUrl = "/pages/privacy-policy/"
   accessibilityUrl = "/pages/accessibility/"
+  # Cloudflare Turnstile site key (public). Leave empty to disable the
+  # widget; when set, the contact form requires a successful challenge
+  # and the Worker must verify the token against TURNSTILE_SECRET.
+  turnstileSiteKey = "0x4AAAAAADqqLhSD2eym-ULb"
 
 [menu]
   [[menu.main]]
